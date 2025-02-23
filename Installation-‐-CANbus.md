@@ -1,5 +1,5 @@
 
-**In order for openpilot to be able to control vehicle speed, it needs to access ignition status, PT-CAN and F-CAN.** (F-CAN doesn't need to be connected with VO540)
+**In order for openpilot to be able to control vehicle speed, it needs to access to ignition status, PT-CAN and F-CAN.** (F-CAN doesn't need to be connected with VO540 )
 
 Connection requirement:
 | Car | **F_Can** | **PT_Can** |

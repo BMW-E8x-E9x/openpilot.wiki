@@ -11,7 +11,7 @@ Connection requirement:
 Refer to [opendbc-BMW](https://github.com/dzid26/opendbc-BMW-E8x-E9x) to explore and contribute to decoding of BMW CAN messages.
 
 
-DIY hardware connections:
+CANbus connections description:
 
 | Wire      |  **Main** & secondary color | Harness pin | Description                | Access location code |
 | --------- | ------------------          | ---------  | ------------------          |------       |
@@ -26,7 +26,11 @@ DIY hardware connections:
 | D_CAN_H   |  **white** & yellow         | CAN3H (obd)|diagnostic bus (optional)    | OBD2 pin 6  |
 | D_CAN_L   |  **white** & blue           | CAN3L (obd)|diagnostic bus (optional)    | OBD2 pin 14 |
 
-STEPPER_SERVO_CAN can be connected instead of K-CAN or added to F-CAN network after desoldering 120 ohm termination resistor from the PCB.
+StepperServoCAN can be added to F-CAN bus after desoldering 120ohm termination resistor from the PCB.
+<img src="https://github.com/user-attachments/assets/dd243657-9e25-4f4a-a7aa-0fb16f23851d" height="200" />
+
+
+
 
 [PT-CAN](https://www.newtis.info/tisv2/a/en/e90-335i-lim/components-connectors/plug-in-comb-type-solder-connectors/connectors-from-x8/x8091-x8091/Ck5ibwF8) and Ignition status are available as splices exposed within [big wire-loom](https://www.newtis.info/tisv2/a/en/e90-325i-lim/components-connectors/plug-in-comb-type-solder-connectors/connectors-from-x1/x10550-x10550/SQCw5q4) in a corner above foot-rest plastic.
 [F-CAN](https://www.newtis.info/tisv2/a/en/e90-335i-lim/components-connectors/plug-in-comb-type-solder-connectors/connectors-from-x1/x14024-x14024/B5OUNoSj) is available as splices exposed in a [wire-loom](https://www.e90post.com/forums/showpost.php?p=20414970&postcount=9) below front of the driver door frame (under foot-well floor lining).

@@ -12,3 +12,6 @@ CANbus connections description:
 | K_CAN_L   |  **green**                  | CAN2L      |body CAN (optional)          |   X15004    |
 | D_CAN_H   |  **white** & yellow         | CAN3H (obd)|diagnostic bus (optional)    | X19527 OBDII pin 6  |
 | D_CAN_L   |  **white** & blue           | CAN3L (obd)|diagnostic bus (optional)    | X19527 OBDII pin 14 |
+
+
+Go to [opendbc-BMW](https://github.com/dzid26/opendbc-BMW-E8x-E9x) to explore and contribute with decoding BMW CAN messages.

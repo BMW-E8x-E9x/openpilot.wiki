@@ -23,8 +23,8 @@ CANbus connections description:
 | KL_15     |  **green** & red            | IGN        |ignition indicator terminal  |   X10550    |
 | K_CAN_H   |  **orange** & green         | CAN2H      |body CAN (optional)          |   X15003    |
 | K_CAN_L   |  **green**                  | CAN2L      |body CAN (optional)          |   X15004    |
-| D_CAN_H   |  **white** & yellow         | CAN3H (obd)|diagnostic bus (optional)    | OBD2 pin 6  |
-| D_CAN_L   |  **white** & blue           | CAN3L (obd)|diagnostic bus (optional)    | OBD2 pin 14 |
+| D_CAN_H   |  **white** & yellow         | CAN3H (obd)|diagnostic bus (optional)    | X19527 OBDII pin 6  |
+| D_CAN_L   |  **white** & blue           | CAN3L (obd)|diagnostic bus (optional)    | X19527 OBDII pin 14 |
 
 StepperServoCAN can be added to F-CAN bus after desoldering 120ohm termination resistor from the PCB.
 <img src="https://github.com/user-attachments/assets/dd243657-9e25-4f4a-a7aa-0fb16f23851d" height="200" />

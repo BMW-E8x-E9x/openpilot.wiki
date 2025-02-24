@@ -7,9 +7,9 @@ Since it uses cruise control CAN bus requests to adjust speed it inherits limita
 The speed target relies purely on openpilot vision model and it may not always be accurate too.
 
 BMW E-series 2008-2013 have 3 vehicle options regarding the cruise control:
-- VO540 **[supported]** - normal cruise control - managed by ECU and typical for 1-series, but can be relatively easily programmed to VO544 on 6-cylinder cars[using NCSExpert](https://www.1addicts.com/forums/showthread.php?t=1138536)
-- VO544 **[supported]**  - dynamic cruise control (DCC) - managed by DSC and enables brake activation if speed target is far from actual speed. This option is often present in  3-series and all E92.
-- VO541 **[not yet supported]**  - active cruise control (ACC) - BMW's radar solution - this is rare option and reportedly, it had issues with going out of calibration. It probably would work with openpilot, but was not validated. I am investigating ACC interfaces and it they will allow for proper brake/gas control even for cars without ACC.
+- Normal Cruise Control (CC) - VO540 **[supported]** - controlled by ECU and typical for 1-series and some lower trims, but can be relatively easily programmed to VO544 on 6-cylinder cars [using NCSExpert](https://www.1addicts.com/forums/showthread.php?t=1138536) - going back is a bit more tricky as requires resetting DME variant config.
+- Dynamic Cruise Control (DCC) - VO544 **[supported]** - controlled by DSC and enables brake activation if speed target is far from actual speed. This option is often present in  3-series and all E92.
+- Active Cruise Control  (ACC) - VO541 **[not yet supported]**  - BMW's radar solution - this is rare option and reportedly had issues with losing its calibration. This will be ultimate solution for Openpilot. While most cars don't have the hardware, we can emulate ACC communication relatively easily. TBD
 
 
-Each cruise control option can operate in mph or kph (can be changed globally via vehicle setting or only for cruise using NCSExpert). Currently control units are [hardcoded](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/blob/master-ci/selfdrive/car/bmw/carstate.py#L110) to metric for better control resolution.
+Each cruise control option can operate in mph or kph (can be changed globally via vehicle setting or [specifically](https://github.com/dzid26/BMW_coding/commit/6ba17167e5cf2e024747ce958234bd0ece8999bd) for the cruise - using NCSDummy. Use metric units for better speed resolution). Controls units are detected indirectly by comparing speed to first set cruise speed (not ideal). 

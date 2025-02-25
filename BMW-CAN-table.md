@@ -2,10 +2,10 @@ CANbus connections description:
 
 | Wire      |  **Main** & secondary color | Harness pin | Description                | Access location code |
 | --------- | ------------------          | ---------  | ------------------          |------       |
-| PT_CAN_H  | **blue** &  red             | CAN0H      |powertrain CAN               |   X10548    |
-| PT_CAN_L  | **red**                     | CAN0L      |powertrain CAN               |   X10549    |
-| F_CAN_H   |  **white** & yellow         | CAN1H      |chases CAN (see table above) |   X13722    |
-| F_CAN_L   |  **white** & blue           | CAN1L      |chassis CAN                   |   X13723    |
+| PT_CAN_H  | **blue** &  red ![ blue &  red ](https://github.com/user-attachments/assets/d6fa949e-b255-4655-a1d6-fa4f84362de7)| CAN0H      |powertrain CAN               |   X10548    |
+| PT_CAN_L  | **red** ![image](https://github.com/user-attachments/assets/e967946c-42eb-4400-a423-2be8e2d7520a)                | CAN0L      |powertrain CAN               |   X10549    |
+| F_CAN_H   |  **white** & yellow  ![image](https://github.com/user-attachments/assets/33723950-3993-4186-ba78-5e3c358a8184)       | CAN1H      |chases CAN (see table above) |   X13722    |
+| F_CAN_L   |  **white** & blue   ![image](https://github.com/user-attachments/assets/eff79984-2991-4aab-ac27-8cd9364ee268)       | CAN1L      |chassis CAN                   |   X13723    |
 | Optional: |                             |            |                             |             |
 | KL_15     |  **green** & red            | IGN        |ignition indicator terminal  |   X10550    |
 | K_CAN_H   |  **orange** & green         | CAN2H      |body CAN (optional)          |   X15003    |

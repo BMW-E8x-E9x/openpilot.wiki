@@ -14,6 +14,7 @@ It is unlikely that E-series EPS steering can be controlled via CAN bus (though 
 While the steering racks differ, the steering column for E8x, E9x are mostly dimensionally the same (so far).
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/0ab6a40c-c139-4d9b-9316-d528819c0f9b"> Type A (corrugated)
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/1699c52b-b6fd-4cba-9db0-a0462777cfa1"> Type B (ribs) 
 
 (They are also very cheap.)
@@ -32,7 +33,7 @@ So far there are two solution:
   - uses two half-gears that click on the shaft
   - doesn't feel smooth at high load
 - **[Nema23](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/wiki/Nema23-actuator-mount)** motor with a belt and pulleys
-  - it's a WIP
+  - it's a work in progress
   - should be good for all roads
   - needs removal of shaft end-bolt to install the belt and the pulley 
   - should be smoother under load

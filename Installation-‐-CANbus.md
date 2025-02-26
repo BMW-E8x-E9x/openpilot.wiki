@@ -32,9 +32,9 @@ F-CAN was harder to access as it required popping door step panel and lifting ca
 ## Harness
 Comma Harness Box can be used, but also it can be DIY'ed, as currently we don't need switching between the busses (this may change for ACC option). 
 
-![Schematic](https://github.com/user-attachments/assets/a1e2b333-744f-4167-9d5a-0ddb180b7f2a)
-<img width="461" alt="breakoutboard" src="https://github.com/user-attachments/assets/8c027613-95af-432c-ae6f-db258b98dd63" />
+<img height="400" alt="Schematic" src="https://github.com/user-attachments/assets/a1e2b333-744f-4167-9d5a-0ddb180b7f2a" />
+<img height="300"  alt="breakoutboard" src="https://github.com/user-attachments/assets/8c027613-95af-432c-ae6f-db258b98dd63" />
 
-And finally CAN mapping is [here](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/blob/7e2588c87513a0093001721d9bb0757a5e08ccef/selfdrive/car/bmw/values.py#L33-L37).
+And finally, BMW CAN mapping is [here](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/blob/7e2588c87513a0093001721d9bb0757a5e08ccef/selfdrive/car/bmw/values.py#L33-L37).
 
-And on the car side - [here](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/wiki/BMW-CAN-table).
+And on the car side is [here](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/wiki/BMW-CAN-table).

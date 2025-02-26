@@ -6,7 +6,7 @@
 
 ## BOM:
 1. https://shop.retropilot.org/product/stepperservocan/ Motor + controller
-2. https://www.aliexpress.com/item/1005006288364512.html  6x5.5mm, 15 Teeth - order early as the shipping is slow2. 
+2. https://www.aliexpress.com/item/1005006288364512.html  6x5.5mm, 15 Teeth
 3. https://www.aliexpress.com/item/1005006340640135.html  Diameter 91-114mm  (about 10cm) - this is to add rigidity to the mount.
 4. https://www.aliexpress.com/item/4000608006775.html M3
 5. https://www.aliexpress.com/item/4001124764850.html M3x6

@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/2819857e-9e5d-4e20-8e4e-7ded5a34a2db
+
 This is development fork for openpilot integration specific to BMW E-series 2008-2013. (BMW E8x, E9x, maybe E60).
 (My car is E82 with added DCC and servotronic).
 

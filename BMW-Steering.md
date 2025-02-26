@@ -26,7 +26,7 @@ Steering column shape allow for the actuator to be attached on its retractable s
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/29b15f02-bc71-4579-a412-7d9048bd1b92">
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/3d641e04-294c-4c5f-9b1b-442dae336018">
 
-
+### Assemblies
 So far there are two solution:
 - **[Nema17](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/wiki/Nema17-actuator-mount)** geared motor with helical gears
   - good for most roads

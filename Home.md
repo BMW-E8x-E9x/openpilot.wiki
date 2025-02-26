@@ -10,6 +10,8 @@ This is development fork for openpilot integration specific to BMW E-series 2008
 Since it uses cruise control CAN bus requests to adjust speed it inherits limitation of the stock cruise control, such as minimum 20mph engagement speed and acceleration rates.
 The speed target relies purely on openpilot vision model and it may not always be accurate too.
 
+***
+
 BMW E-series 2008-2013 have 3 vehicle options regarding the cruise control:
 - Normal Cruise Control (CC) - VO540 **[supported]** - controlled by ECU and typical for 1-series and some lower trims, but can be relatively easily programmed to VO544 on 6-cylinder cars [using NCSExpert](https://www.1addicts.com/forums/showthread.php?t=1138536) - going back is a bit more tricky as requires resetting DME variant config.
 - Dynamic Cruise Control (DCC) - VO544 **[supported]** - controlled by DSC and enables brake activation if speed target is far from actual speed. This option is often present in  3-series and all E92.

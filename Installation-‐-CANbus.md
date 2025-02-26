@@ -22,7 +22,7 @@ There are many places, but this one is best ;)
 <img width="205" alt="image" src="https://github.com/user-attachments/assets/a84fd4bf-6db3-4279-9475-6a372fa00bde" />
 
 
-"Splices" are just wires twisted together and covered with a plastic sleeve. As all CANbus, PT-CAN has two splices - CAN Low and CAN High. 
+"Splices" are just wires twisted together and covered with a plastic sleeve. All CANbuses have two splices - CAN Low and CAN High. 
 
 We need to add wire to each one of them and route it to the harness.
 

@@ -33,10 +33,12 @@ We need to add wire to each one of them and route it to the harness.
 F-CAN was harder to access as it required popping door step panel and lifting carpet floor a bit while adding a new wires to splice pair.
 
 ## Harness
-Comma Harness Box can be used, but also it can be DIY'ed, as currently we don't need switching between the busses (this may change for ACC option). 
+Comma Harness Box can be used, but also it can be easily DIY'ed using a resistor, jumpers and screw terminals, as currently we don't need switching between the busses (this may change for ACC option). 
+The resistor can be probably between 100-400 ohms. 
 
 <img height="300" alt="Schematic" src="https://github.com/user-attachments/assets/a1e2b333-744f-4167-9d5a-0ddb180b7f2a" />
 <img height="220"  alt="breakoutboard" src="https://github.com/user-attachments/assets/8c027613-95af-432c-ae6f-db258b98dd63" />
+
 
 And finally, BMW CAN mapping is [here](https://github.com/dzid26/openpilot-for-BMW-E8x-E9x/blob/7e2588c87513a0093001721d9bb0757a5e08ccef/selfdrive/car/bmw/values.py#L33-L37).
 

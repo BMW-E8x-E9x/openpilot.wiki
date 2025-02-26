@@ -17,7 +17,7 @@ It is possible to code in DCC in many
 There are many places, but this one is best ;)
 
 
-**PT-CAN **and Ignition status are spliced in a big wire-loom in the driver footwell corner above footrest plastic cover.
+**PT-CAN** and Ignition status are spliced in a big wire-loom in the driver footwell corner above footrest plastic cover.
 <img width="585" alt="image" src="https://github.com/user-attachments/assets/143bc182-d893-4e43-b6f3-cea9604bd17f" />
 
 

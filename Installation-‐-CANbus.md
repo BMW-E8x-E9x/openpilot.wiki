@@ -19,9 +19,12 @@ There are many places, but this one is best ;)
 
 **PT-CAN** and Ignition status are spliced in a big wire-loom in the driver footwell corner above footrest plastic cover.
 <img width="585" alt="image" src="https://github.com/user-attachments/assets/143bc182-d893-4e43-b6f3-cea9604bd17f" />
+<img width="405" alt="image" src="https://github.com/user-attachments/assets/a84fd4bf-6db3-4279-9475-6a372fa00bde" />
 
 
-"Splices" are just wires twisted together and covered with a plastic sleeve. As all CANbus, PT-CAN has two splices - CAN Low and CAN High. We need to add wire to each one of them and route it to the harness.
+"Splices" are just wires twisted together and covered with a plastic sleeve. As all CANbus, PT-CAN has two splices - CAN Low and CAN High. 
+
+We need to add wire to each one of them and route it to the harness.
 
 **F-CAN** is available as splices exposed in a wire-loom below front of the driver door frame (under footwell floor lining).
 *(This is for LHD car. Verify CANbus placement for RHD)* 

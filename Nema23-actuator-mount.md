@@ -1,4 +1,4 @@
-<img width="606" height="407" alt="image" src="https://github.com/user-attachments/assets/bdd396f9-e5ab-4c16-ae09-1f9feea358bb" />
+<img width="606" alt="image" src="https://github.com/user-attachments/assets/bdd396f9-e5ab-4c16-ae09-1f9feea358bb" />
 
 BOM:
 1. https://shop.retropilot.org/product/stepperservocan/ controller
